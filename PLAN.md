@@ -2,6 +2,13 @@
 
 A Civilization-style interactive atlas of India built from real public data.
 
+> **Status (built 2026-12-04):** live at
+> [ajaybe-ops.github.io/indiaciv](https://ajaybe-ops.github.io/indiaciv/).
+> The plan below is the original design; the shipped build has **2,197**
+> land hexes at a 25 km circumradius, not the 1,200–1,600 estimate. The
+> deviation is reported in the app and in `DATA_NOTES.md`. All 19 lenses, 640
+> districts, 2,978 cities, 9 advisors and the gap register are implemented.
+
 ## 1. Geometry & tiling
 
 - **Tiling:** custom axial hex grid (pointy-top), 25 km circumradius (~43 km across flats, ~1,624 km² per cell), generated in a sinusoidal equal-area projection. H3's native DLLs were blocked by the build machine's application-control policy, so the spec's permitted alternative ("custom hex tiling") is used. Cell IDs: `H####`.
