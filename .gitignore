@@ -1,0 +1,24 @@
+# raw downloads and generated intermediates are not committed
+data/raw/
+data/processed/
+!data/README.md
+
+# web build output and dependencies
+web/node_modules/
+web/dist/
+
+# python
+__pycache__/
+*.pyc
+.venv*/
+.venv-indiaciv/
+
+# local tooling
+.env
+.DS_Store
+Thumbs.db
+*.log
+
+# editor
+.vscode/
+.idea/
